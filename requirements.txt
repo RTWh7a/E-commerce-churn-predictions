@@ -1,0 +1,16 @@
+pandas
+numpy
+streamlit
+plotly
+joblib
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+xgboost
+catboost
+opendatasets
+ipython
+fastapi
+uvicorn[standard]
+gradio
